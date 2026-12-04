@@ -32,6 +32,10 @@ const routeList: RouteProps[] = [
     label: "About",
   },
   {
+    href: "#events",
+    label: "Events",
+  },
+  {
     href: "#team",
     label: "Team",
   },

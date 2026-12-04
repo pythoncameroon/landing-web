@@ -1,4 +1,5 @@
 import {About} from "@/containers/About";
+import {Events} from "@/containers/Events";
 import {FAQ} from "@/containers/FAQ";
 import {Footer} from "@/layouts/Footer";
 import {Hero} from "@/containers/Hero";
@@ -19,6 +20,7 @@ function App() {
       <Hero/>
       <Sponsors/>
       <About/>
+      <Events/>
       <HowItWorks/>
       <Services/>
       <Applications/>
