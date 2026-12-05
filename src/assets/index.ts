@@ -9,9 +9,6 @@ import cameroonFlag from "./images/flag-cameroon.webp";
 import steve from "./organizers/steve.webp";
 import edmond from "./organizers/edmondMakolle.webp";
 import ange from "./organizers/angeDemanou.webp";
-import djoko from "./organizers/djoko.webp";
-import abuambou from "./organizers/abuambouEvodia.webp";
-import essi from "./organizers/essi.webp";
  
  
 export {
@@ -19,8 +16,5 @@ export {
   cameroonFlag, 
   steve, 
   edmond, 
-  ange, 
-  djoko, 
-  abuambou, 
-  essi 
+  ange
 };
